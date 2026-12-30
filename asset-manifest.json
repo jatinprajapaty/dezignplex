@@ -1,0 +1,355 @@
+{
+  "note": "Local files were captured from the rendered live site at 2x. Run `npm run fetch-assets` to download the full-resolution originals listed here into public/assets/originals/.",
+  "assets": [
+    {
+      "local": "public/assets/images/gallery-video-call.jpg",
+      "original": "https://framerusercontent.com/images/lY2zfnAigzHGv83azZy0T5GjOhw.jpg",
+      "usedIn": "Gallery row 1"
+    },
+    {
+      "local": "public/assets/images/gallery-lokin-app.jpg",
+      "original": "https://framerusercontent.com/images/JDcxbWJywJIhWnuYma1Yi2g6uE.jpg",
+      "usedIn": "Gallery row 1"
+    },
+    {
+      "local": "public/assets/images/work-paratalk.jpg",
+      "original": "https://framerusercontent.com/images/bnWy8jvUC0NdMlqueiLbxMNtE0.jpg",
+      "usedIn": "Gallery row 1; Our Work: Paratalk"
+    },
+    {
+      "local": "public/assets/images/work-the-social-brains.jpg",
+      "original": "https://framerusercontent.com/images/eDaV3vJ3n3Lk8n34f86Xm4C8Hc.jpg",
+      "usedIn": "Gallery row 1; Our Work: The Social Brains"
+    },
+    {
+      "local": "public/assets/images/gallery-kaliper.jpg",
+      "original": "https://framerusercontent.com/images/eTrUqS9w1mcKJSlrD4GoyQLnE4.jpg",
+      "usedIn": "Gallery row 2"
+    },
+    {
+      "local": "public/assets/images/gallery-skill-school.jpg",
+      "original": "https://framerusercontent.com/images/khTg8B3wq4weIwy9vxA5WeVu0.jpg",
+      "usedIn": "Gallery row 2; Services: Framer ticker"
+    },
+    {
+      "local": "public/assets/images/work-get-out.jpg",
+      "original": "https://framerusercontent.com/images/tt0mygvy0g9sETD0k2kv5AgkX70.jpg",
+      "usedIn": "Gallery row 2; Our Work: Get Out"
+    },
+    {
+      "local": "public/assets/images/work-competishun.jpg",
+      "original": "https://framerusercontent.com/images/ffbu8OwFjP11rT3R1avRzAwStdQ.jpg",
+      "usedIn": "Gallery row 2; Services: Website Design; Our Work: Competishun"
+    },
+    {
+      "local": "public/assets/images/gallery-emotion-ai.jpg",
+      "original": "https://framerusercontent.com/images/f9MuB1l5tIubwEtGt1HCHDCBNg.jpg",
+      "usedIn": "Gallery row 2; Services: Framer ticker"
+    },
+    {
+      "local": "public/assets/images/gallery-pattani.jpg",
+      "original": "https://framerusercontent.com/images/ftJdiIv77CCEO8N8gr7rljmAAQ.jpg",
+      "usedIn": "Gallery row 2; Services: Framer ticker"
+    },
+    {
+      "local": "public/assets/images/service-mobile-app.jpg",
+      "original": "https://framerusercontent.com/images/QBjGXh4SlRYHNk5wxQ2kJ9XWeGE.jpg",
+      "usedIn": "Services: Web & Mobile Apps"
+    },
+    {
+      "local": "public/assets/images/service-clinicbot-dashboard.jpg",
+      "original": "https://framerusercontent.com/images/ZaNuHs2ATWZqfoXrrzKA7IXew2s.png",
+      "usedIn": "Services: MVP"
+    },
+    {
+      "local": "public/assets/avatars/hero-avatar-1.jpg",
+      "original": "https://framerusercontent.com/images/HSdN3buc7axDmcCt1qbemGvxFI.jpeg",
+      "usedIn": "Hero avatar cluster"
+    },
+    {
+      "local": "public/assets/avatars/hero-avatar-2.jpg",
+      "original": "https://framerusercontent.com/images/R2Q4MmN6z1WT0L5JiYzmwqIzTAk.jpg",
+      "usedIn": "Hero avatar cluster"
+    },
+    {
+      "local": "public/assets/avatars/avatar-sunil-gurjan.jpg",
+      "original": "https://framerusercontent.com/images/8bpkQkvDtZjIXPESYJ32Tx86ly0.jpg",
+      "usedIn": "Hero avatar cluster; Review: Sunil Gurjan"
+    },
+    {
+      "local": "public/assets/avatars/avatar-digraj-singh-rajput.jpg",
+      "original": "https://framerusercontent.com/images/af1n6W9PBm7mOcScgmocSLIw.jpg",
+      "usedIn": "Review: Digraj Singh Rajput"
+    },
+    {
+      "local": "public/assets/avatars/avatar-prince-singh.jpg",
+      "original": "https://framerusercontent.com/images/Atefgo0jYCZOaEo409TxnqQnL4.jpg",
+      "usedIn": "Review: Prince Singh"
+    },
+    {
+      "local": "public/assets/avatars/avatar-abhimanyu-kumawat.jpg",
+      "original": "https://framerusercontent.com/images/yoDG77ehRkYfjJTWfGzgWIXyR3k.webp",
+      "usedIn": "Review: Dr. Abhimanyu Kumawat"
+    },
+    {
+      "local": "public/assets/avatars/avatar-realhit.jpg",
+      "original": "https://framerusercontent.com/images/eEwWE8XGVtsH1boruShRH897R4.jpg",
+      "usedIn": "Review: Realhit"
+    },
+    {
+      "local": "public/assets/avatars/avatar-yash-ranjan-mishra.jpg",
+      "original": "https://framerusercontent.com/images/kzAtG0WHI2vYfHngBYOfitJBs.jpeg",
+      "usedIn": "Review: Yash Ranjan Mishra"
+    },
+    {
+      "local": "public/assets/logos/dezignplex-logo.png",
+      "original": "https://framerusercontent.com/images/tnF3uDQGwEh0DJsXopaLYCnUU.svg",
+      "usedIn": "Header logo"
+    },
+    {
+      "local": "public/assets/logos/dezignplex-logo-footer.png",
+      "original": "https://framerusercontent.com/images/HY3tWD6YEaJ1I0YOxG7uTGoew48.svg",
+      "usedIn": "Footer logo"
+    },
+    {
+      "local": "public/assets/logos/footer-wordmark.jpg",
+      "original": "https://framerusercontent.com/images/0bzXmAujWMybjDZSUyyBWTtgDE.svg",
+      "usedIn": "Footer wordmark"
+    },
+    {
+      "local": "public/assets/logos/stars.png",
+      "original": "https://framerusercontent.com/images/SeIKAhcKq3C6kr6a8hh7Agzlwd0.svg",
+      "usedIn": "Hero rating stars"
+    },
+    {
+      "local": "public/assets/logos/quote.png",
+      "original": "https://framerusercontent.com/images/V8Xt3U0pdRKH8gHT9Y2P64zd4.svg",
+      "usedIn": "Review quote mark"
+    },
+    {
+      "local": "public/assets/logos/percent.png",
+      "original": "https://framerusercontent.com/images/Qa3riPp5MggVgXszHUFzBHbms.png",
+      "usedIn": "About stats % sign"
+    },
+    {
+      "local": "public/assets/logos/review-alphamojo.png",
+      "original": "https://framerusercontent.com/images/6WG9YKLstUM2pIzNXbi3kQojzNQ.svg",
+      "usedIn": "Review logo"
+    },
+    {
+      "local": "public/assets/logos/review-the-social-brains.png",
+      "original": "https://framerusercontent.com/images/ko7Hch89TwAnBtF6U2OZu6PZKI.svg",
+      "usedIn": "Review logo"
+    },
+    {
+      "local": "public/assets/logos/review-kotamentrs.png",
+      "original": "https://framerusercontent.com/images/Qc7xm2Y6R3idmfZMgkchjoSArCE.png",
+      "usedIn": "Review logo"
+    },
+    {
+      "local": "public/assets/logos/review-ott-bharat.png",
+      "original": "https://framerusercontent.com/images/JtMyYJSE702o8u69h0RglTff0.jpg",
+      "usedIn": "Review logo"
+    },
+    {
+      "local": "public/assets/logos/review-paratalks.png",
+      "original": "https://framerusercontent.com/images/w53k3pjWgiQe4gi5Ztq1YEWin2Q.svg",
+      "usedIn": "Review logo"
+    },
+    {
+      "local": "public/assets/logos/review-creatortube.png",
+      "original": "https://framerusercontent.com/images/xt3gf95g2LBP2PgCYwIMp9SKNA.svg",
+      "usedIn": "Review logo"
+    },
+    {
+      "local": "public/assets/logos/client-ott-bharat.png",
+      "original": "https://framerusercontent.com/images/4eey0JuxSPqsE51TtkFMl3NNIAk.png",
+      "usedIn": "Trusted-by strip"
+    },
+    {
+      "local": "public/assets/logos/client-neet-kaka-jee.png",
+      "original": "https://framerusercontent.com/images/usPr7hmlAIZhQhaVi6VQLlXqAwE.png",
+      "usedIn": "Trusted-by strip"
+    },
+    {
+      "local": "public/assets/logos/client-as.png",
+      "original": "https://framerusercontent.com/images/t6brKIEPhZm8Wn6ZN03Nxl0NeJ4.png",
+      "usedIn": "Trusted-by strip"
+    },
+    {
+      "local": "public/assets/logos/client-competishun.png",
+      "original": "https://framerusercontent.com/images/E7aFcGPaz3YVfTY9eP9FVVVyzaY.png",
+      "usedIn": "Trusted-by strip"
+    },
+    {
+      "local": "public/assets/logos/client-chakh-kar-dekho.png",
+      "original": "https://framerusercontent.com/images/G2ShAIZlbJqqHrtB7ADFIKTiQ.svg",
+      "usedIn": "Trusted-by strip"
+    },
+    {
+      "local": "public/assets/logos/client-paratalks.png",
+      "original": null,
+      "usedIn": "Trusted-by strip (inline SVG/CSS background on the live site; captured as PNG)"
+    },
+    {
+      "local": "public/assets/logos/client-alphamojo.png",
+      "original": null,
+      "usedIn": "Trusted-by strip (inline SVG/CSS background on the live site; captured as PNG)"
+    },
+    {
+      "local": "public/assets/logos/client-kaliper.png",
+      "original": null,
+      "usedIn": "Trusted-by strip (inline SVG/CSS background on the live site; captured as PNG)"
+    },
+    {
+      "local": "public/assets/logos/client-clusterx-mark.png",
+      "original": null,
+      "usedIn": "Trusted-by strip (inline SVG/CSS background on the live site; captured as PNG)"
+    },
+    {
+      "local": "public/assets/logos/client-creatortube.png",
+      "original": null,
+      "usedIn": "Trusted-by strip (inline SVG/CSS background on the live site; captured as PNG)"
+    },
+    {
+      "local": "public/assets/icons/chip-copywriting.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/chip-customcode.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/chip-framermigration.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/chip-icons.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/chip-landingpages.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/chip-optimization.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/chip-posters.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/chip-seo.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/chip-socialmedia.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/chip-videomotiongraphics.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/cursor0.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/cursor1.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/hero-tiles.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/ico-arrow.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/ico-getstarted.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/ico-phone.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/lbl-aboutus.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/lbl-faqs.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/lbl-ourservice.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/lbl-ourwork.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/lbl-process.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/lbl-review.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/svc-framerdesign.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/svc-graphicdesign.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/svc-logodesign.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/svc-mvpdesigndevelopment.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/svc-webmobileapps.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    },
+    {
+      "local": "public/assets/icons/svc-websitedesign.png",
+      "original": null,
+      "usedIn": "Inline SVG icon on the live site; captured as PNG at 4x"
+    }
+  ]
+}

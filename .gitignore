@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# OS / editor
+.DS_Store
+*.log
+
+# Unrelated local files (not part of the website)
+Faltu Project - Premiere/
+Faltu Project - Premiere.zip
+feedhive-screenshots/
